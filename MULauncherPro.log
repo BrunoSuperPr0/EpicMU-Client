@@ -1,0 +1,5 @@
+2026-03-27 15:22:33 [ERROR] PublicKey not found in Settings.nx
+2026-03-27 15:22:33 [ERROR] Settings load failed or invalid configuration
+2026-03-27 15:22:51 [ERROR] License validation failed
+2026-03-27 15:23:02 [ERROR] Error downloading update list after all retries: Response status code does not indicate success: 404 (Not Found).
+2026-03-27 15:23:02 [ERROR] Error in InitUpdateAsync: Response status code does not indicate success: 404 (Not Found).
